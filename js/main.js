@@ -1,6 +1,5 @@
 /* =========================================================
    MAIN.JS — Core page behaviors (loaded on every page)
-   - Page loader hide on load
    - Footer year
    - Image drag prevention
    - Scroll progress bar
@@ -18,6 +17,9 @@
    ========================================================= */
 (function () {
   "use strict";
+  // Tells the inline <head> failsafe that scripts loaded, so content
+  // hidden for reveal animations will be shown by this file.
+  window.jvkMainReady = true;
 
   const prefersReducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
@@ -25,31 +27,6 @@
   const isTouch = window.matchMedia(
     "(hover: none), (pointer: coarse)"
   ).matches;
-
-  /* ---------- 1. PAGE LOADER ---------- */
-  const loader = document.getElementById("pageLoader");
-  if (loader) {
-    const hideLoader = () => {
-      setTimeout(() => {
-        loader.classList.add("is-hidden");
-        setTimeout(() => {
-          if (loader.parentNode) loader.parentNode.removeChild(loader);
-        }, 900);
-      }, 600);
-    };
-    if (document.readyState === "complete") hideLoader();
-    else window.addEventListener("load", hideLoader);
-    // Safety fallback
-    setTimeout(() => {
-      if (loader && !loader.classList.contains("is-hidden")) {
-        loader.classList.add("is-hidden");
-        setTimeout(
-          () => loader.parentNode && loader.parentNode.removeChild(loader),
-          900
-        );
-      }
-    }, 4000);
-  }
 
   /* ---------- 2. FOOTER YEAR ---------- */
   const yearEl = document.getElementById("year");
@@ -122,8 +99,10 @@
       inner.textContent = text;
       line.appendChild(inner);
     });
-    window.addEventListener("load", () => {
-      const startDelay = 300;
+    // Start right away (scripts are deferred, so the DOM is ready) instead of
+    // waiting for every image to finish downloading.
+    requestAnimationFrame(() => {
+      const startDelay = 80;
       titleLines.forEach((line) => {
         const idx = parseInt(line.dataset.revealLine || "0", 10);
         setTimeout(

@@ -69,7 +69,7 @@
 
   .journal-grid { grid-template-columns: 1fr 1fr; }
 
-  .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+  .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 48px; }
   .contact-aside { position: static; max-width: 560px; width: 100%; }
 
   .footer-top { grid-template-columns: 1fr; gap: 48px; }
@@ -163,6 +163,11 @@
   .footer-bottom { flex-direction: column; text-align: center; }
 }
 
+/* Long service titles stay on one line only where there is room */
+@media (min-width: 641px) {
+  .service-title-nowrap { white-space: nowrap; }
+}
+
 /* ---------- 480px — small mobile ---------- */
 @media (max-width: 480px) {
   .brand-text { display: none; }
@@ -186,7 +191,6 @@
   .site-header,
   .mobile-menu,
   .scroll-progress,
-  .page-loader,
   .credentials,
   .quote-controls,
   .back-to-top,
