@@ -15,7 +15,7 @@
       if (!contactForm.reportValidity()) return;
 
       const formData = new FormData(contactForm);
-      const recipient = contactForm.dataset.recipient || "admin@jvktech.com";
+      const recipient = contactForm.dataset.recipient || "jvktechno@gmail.com";
       const cc = contactForm.dataset.cc || "";
       const subject = formData.get("subject") || "Website enquiry";
       const body = [
@@ -38,7 +38,7 @@
       const note = contactForm.querySelector(".form-note");
       if (note) {
         note.textContent =
-          "Opening your email app — if nothing happens, write to admin@jvktech.com directly.";
+          "Opening your email app — if nothing happens, write to jvktechno@gmail.com directly.";
       }
     });
   }
