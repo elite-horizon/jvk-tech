@@ -5,20 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Page not found | JVK Technologies</title>
     <meta name="robots" content="noindex, follow">
-    <link rel="icon" href="assets/jvk-logo.png">
+    <link rel="icon" href="/assets/jvk-logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <script>!function(){var t=localStorage.getItem('jvk-theme')||'system';var e=t==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t;document.documentElement.setAttribute('data-theme',e)}()</script>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/animations.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+    <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.jvkMainReady)document.documentElement.classList.remove('js')},3000);try{var t=localStorage.getItem('jvk-theme')||'system';var e=t==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t;document.documentElement.setAttribute('data-theme',e)}catch(x){}</script>
   </head>
   <body>
 
-    <div class="page-loader" id="pageLoader" aria-hidden="true">
-      <div class="loader-inner"><div class="loader-mark"><span class="loader-line"></span><span class="loader-line"></span></div><p class="loader-text">JVK Technologies</p></div>
-    </div>
 
 
     <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -26,42 +23,42 @@
     <!-- Same navbar as other pages -->
     <header class="site-header" id="siteHeader">
       <div class="header-inner">
-        <a href="index.html" class="brand" aria-label="JVK Technologies home" data-magnetic>
-          <span class="brand-mark"><img src="assets/jvk-logo.png" alt="JVK Technologies" width="28" height="28"></span>
+        <a href="/" class="brand" aria-label="JVK Technologies home" data-magnetic>
+          <span class="brand-mark"><img src="/assets/jvk-logo.png" alt="JVK Technologies" width="28" height="28"></span>
           <span class="brand-text"><span class="brand-name">JVK</span><span class="brand-sub">Technologies</span></span>
         </a>
         <nav class="primary-nav" id="primaryNav" aria-label="Primary">
           <ul class="nav-list">
-            <li><a href="index.html" class="nav-link" data-navlink>Home<span class="nav-underline"></span></a></li>
+            <li><a href="/" class="nav-link" data-navlink>Home<span class="nav-underline"></span></a></li>
             <li class="has-mega">
-              <a href="index.html#services" class="nav-link" data-navlink>Services<span class="nav-underline"></span></a>
+              <a href="/#services" class="nav-link" data-navlink>Services<span class="nav-underline"></span></a>
               <div class="mega-menu" aria-hidden="true">
                 <div class="mega-inner">
                   <div class="mega-col">
                     <p class="mega-label">Academic</p>
-                    <a href="index.html#services" class="mega-item"><span class="mega-num">01</span><span class="mega-name">Paper Publications</span></a>
-                    <a href="index.html#services" class="mega-item"><span class="mega-num">02</span><span class="mega-name">Thesis &amp; PhD</span></a>
-                    <a href="index.html#services" class="mega-item"><span class="mega-num">03</span><span class="mega-name">Books &amp; E-Publishing</span></a>
+                    <a href="/#paper-publications" class="mega-item"><span class="mega-num">01</span><span class="mega-name">Paper Publications</span></a>
+                    <a href="/#thesis-phd" class="mega-item"><span class="mega-num">04</span><span class="mega-name">Thesis &amp; PhD</span></a>
+                    <a href="/#books-e-publishing" class="mega-item"><span class="mega-num">05</span><span class="mega-name">Books &amp; E-Publishing</span></a>
                   </div>
                   <div class="mega-col">
                     <p class="mega-label">Intellectual Property</p>
-                    <a href="index.html#services" class="mega-item"><span class="mega-num">04</span><span class="mega-name">Patent Publication</span></a>
-                    <a href="index.html#services" class="mega-item"><span class="mega-num">05</span><span class="mega-name">Copyrights</span></a>
+                    <a href="/#patent-publication" class="mega-item"><span class="mega-num">02</span><span class="mega-name">Patent Publication</span></a>
+                    <a href="/#copyrights" class="mega-item"><span class="mega-num">03</span><span class="mega-name">Copyrights</span></a>
                   </div>
                   <div class="mega-col">
                     <p class="mega-label">Technology</p>
-                    <a href="index.html#services" class="mega-item"><span class="mega-num">06</span><span class="mega-name">Web, Hosting &amp; Internships</span></a>
+                    <a href="/#web-hosting-internships" class="mega-item"><span class="mega-num">06</span><span class="mega-name">Web, Hosting &amp; Internships</span></a>
                   </div>
                   <div class="mega-cta">
                     <p class="mega-cta-label">Begin a conversation</p>
-                    <a href="contact.html" class="mega-cta-link">Start a consultation<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                    <a href="/contact.html" class="mega-cta-link">Start a consultation<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                   </div>
                 </div>
               </div>
             </li>
-            <li><a href="about.html" class="nav-link" data-navlink>About<span class="nav-underline"></span></a></li>
-            <li><a href="contact.html" class="nav-link" data-navlink>Contact<span class="nav-underline"></span></a></li>
-            <li><a href="privacy-policy.html" class="nav-link" data-navlink>Privacy<span class="nav-underline"></span></a></li>
+            <li><a href="/about.html" class="nav-link" data-navlink>About<span class="nav-underline"></span></a></li>
+            <li><a href="/contact.html" class="nav-link" data-navlink>Contact<span class="nav-underline"></span></a></li>
+            <li><a href="/privacy-policy.html" class="nav-link" data-navlink>Privacy<span class="nav-underline"></span></a></li>
           </ul>
         </nav>
         <div class="header-cta">
@@ -70,7 +67,7 @@
             <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
             <svg class="icon-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
           </button>
-          <a href="contact.html" class="btn btn-gold btn-magnetic" data-magnetic><span>Enquire</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="/contact.html" class="btn btn-gold btn-magnetic" data-magnetic><span>Enquire</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
         <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
       </div>
@@ -79,12 +76,12 @@
     <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
       <div class="mobile-menu-inner">
         <nav class="mobile-nav" aria-label="Mobile">
-          <a href="index.html">Home</a>
-          <a href="about.html">About</a>
-          <a href="index.html#services">Services</a>
-          <a href="contact.html">Contact</a>
-          <a href="privacy-policy.html">Privacy</a>
-          <a href="contact.html" class="mobile-cta">Enquire</a>
+          <a href="/">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/#services">Services</a>
+          <a href="/contact.html">Contact</a>
+          <a href="/privacy-policy.html">Privacy</a>
+          <a href="/contact.html" class="mobile-cta">Enquire</a>
         </nav>
         <div class="mobile-meta">
           <a href="mailto:admin@jvktech.com">admin@jvktech.com</a>
@@ -119,11 +116,11 @@
           </p>
 
           <div class="error-actions">
-            <a href="index.html" class="btn btn-dark btn-magnetic" data-magnetic>
+            <a href="/" class="btn btn-dark btn-magnetic" data-magnetic>
               <span>Go back home</span>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-            <a href="contact.html" class="btn btn-ghost btn-magnetic" data-magnetic>
+            <a href="/contact.html" class="btn btn-ghost btn-magnetic" data-magnetic>
               <span>Contact us</span>
             </a>
           </div>
@@ -137,8 +134,8 @@
       <div class="container">
         <div class="footer-top">
           <div class="footer-brand">
-            <a href="index.html" class="brand" aria-label="JVK Technologies home">
-              <span class="brand-mark"><img src="assets/jvk-logo.png" alt="JVK Technologies" width="32" height="32"></span>
+            <a href="/" class="brand" aria-label="JVK Technologies home">
+              <span class="brand-mark"><img src="/assets/jvk-logo.png" alt="JVK Technologies" width="32" height="32"></span>
               <span class="brand-text"><span class="brand-name">JVK</span><span class="brand-sub">Technologies</span></span>
             </a>
             <p class="footer-tagline">The art of scholarly precision — research, publication, patent and technology support from Gudivada, Andhra Pradesh.</p>
@@ -147,23 +144,23 @@
             <div class="footer-col">
               <h4>Navigate</h4>
               <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="index.html#services">Services</a></li>
-                <li><a href="index.html#work">Work</a></li>
-                <li><a href="index.html#process">Process</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="/">Home</a></li>
+                <li><a href="/about.html">About</a></li>
+                <li><a href="/#services">Services</a></li>
+                <li><a href="/#work">Work</a></li>
+                <li><a href="/#process">Process</a></li>
+                <li><a href="/contact.html">Contact</a></li>
               </ul>
             </div>
             <div class="footer-col">
               <h4>Services</h4>
               <ul>
-                <li><a href="index.html#services">Paper Publications</a></li>
-                <li><a href="index.html#services">Patent Publication</a></li>
-                <li><a href="index.html#services">Copyrights</a></li>
-                <li><a href="index.html#services">Thesis &amp; PhD</a></li>
-                <li><a href="index.html#services">Books &amp; E-Publishing</a></li>
-                <li><a href="index.html#services">Web &amp; Hosting</a></li>
+                <li><a href="/#paper-publications">Paper Publications</a></li>
+                <li><a href="/#patent-publication">Patent Publication</a></li>
+                <li><a href="/#copyrights">Copyrights</a></li>
+                <li><a href="/#thesis-phd">Thesis &amp; PhD</a></li>
+                <li><a href="/#books-e-publishing">Books &amp; E-Publishing</a></li>
+                <li><a href="/#web-hosting-internships">Web &amp; Hosting</a></li>
               </ul>
             </div>
             <div class="footer-col">
@@ -207,12 +204,12 @@
       </button>
     </div>
 
-    <script src="js/main.js" defer></script>
-    <script src="js/navigation.js" defer></script>
-    <script src="js/slider.js" defer></script>
-    <script src="js/contact.js" defer></script>
-    <script src="js/theme.js" defer></script>
-    <script src="js/fab.js" defer></script>
+    <script src="/js/main.js" defer></script>
+    <script src="/js/navigation.js" defer></script>
+    <script src="/js/slider.js" defer></script>
+    <script src="/js/contact.js" defer></script>
+    <script src="/js/theme.js" defer></script>
+    <script src="/js/fab.js" defer></script>
 <!-- 
   Designed by cr indresh
   GitHub: https://github.com/cr-indresh

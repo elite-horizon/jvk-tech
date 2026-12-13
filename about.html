@@ -16,12 +16,17 @@
   <meta property="og:description"
     content="JVK Technologies helps scholars, creators and businesses organize research, publication, IP and web deliverables.">
   <meta property="og:url" content="https://jvktech.com/about.html">
-  <meta property="og:image" content="https://jvktech.com/images/hero-2.jpg">
+  <meta property="og:image" content="https://jvktech.com/images/og/og-about.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="About JVK Technologies, Gudivada">
+  <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="About JVK Technologies">
   <meta name="twitter:description"
     content="Academic, publication, patent, copyright, web and training support from Gudivada, Andhra Pradesh.">
-  <meta name="twitter:image" content="https://jvktech.com/images/hero-2.jpg">
+  <meta name="twitter:image" content="https://jvktech.com/images/og/og-about.jpg">
+  <meta name="twitter:image:alt" content="About JVK Technologies, Gudivada">
   <link rel="icon" href="assets/jvk-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +35,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <script>!function () { var t = localStorage.getItem('jvk-theme') || 'system'; var e = t === 'system' ? (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light') : t; document.documentElement.setAttribute('data-theme', e) }()</script>
+  <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.jvkMainReady)document.documentElement.classList.remove('js')},3000);try{var t=localStorage.getItem('jvk-theme')||'system';var e=t==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t;document.documentElement.setAttribute('data-theme',e)}catch(x){}</script>
   <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -55,13 +60,6 @@
 
 <body>
 
-  <!-- Page loader -->
-  <div class="page-loader" id="pageLoader" aria-hidden="true">
-    <div class="loader-inner">
-      <div class="loader-mark"><span class="loader-line"></span><span class="loader-line"></span></div>
-      <p class="loader-text">JVK Technologies</p>
-    </div>
-  </div>
 
 
 
@@ -84,24 +82,18 @@
               <div class="mega-inner">
                 <div class="mega-col">
                   <p class="mega-label">Academic</p>
-                  <a href="index.html#services" class="mega-item"><span class="mega-num">01</span><span
-                      class="mega-name">Paper Publications</span></a>
-                  <a href="index.html#services" class="mega-item"><span class="mega-num">02</span><span
-                      class="mega-name">Thesis &amp; PhD</span></a>
-                  <a href="index.html#services" class="mega-item"><span class="mega-num">03</span><span
-                      class="mega-name">Books &amp; E-Publishing</span></a>
+                  <a href="index.html#paper-publications" class="mega-item"><span class="mega-num">01</span><span class="mega-name">Paper Publications</span></a>
+                  <a href="index.html#thesis-phd" class="mega-item"><span class="mega-num">04</span><span class="mega-name">Thesis &amp; PhD</span></a>
+                  <a href="index.html#books-e-publishing" class="mega-item"><span class="mega-num">05</span><span class="mega-name">Books &amp; E-Publishing</span></a>
                 </div>
                 <div class="mega-col">
                   <p class="mega-label">Intellectual Property</p>
-                  <a href="index.html#services" class="mega-item"><span class="mega-num">04</span><span
-                      class="mega-name">Patent Publication</span></a>
-                  <a href="index.html#services" class="mega-item"><span class="mega-num">05</span><span
-                      class="mega-name">Copyrights</span></a>
+                  <a href="index.html#patent-publication" class="mega-item"><span class="mega-num">02</span><span class="mega-name">Patent Publication</span></a>
+                  <a href="index.html#copyrights" class="mega-item"><span class="mega-num">03</span><span class="mega-name">Copyrights</span></a>
                 </div>
                 <div class="mega-col">
                   <p class="mega-label">Technology</p>
-                  <a href="index.html#services" class="mega-item"><span class="mega-num">06</span><span
-                      class="mega-name">Web, Hosting &amp; Internships</span></a>
+                  <a href="index.html#web-hosting-internships" class="mega-item"><span class="mega-num">06</span><span class="mega-name">Web, Hosting &amp; Internships</span></a>
                 </div>
                 <div class="mega-cta">
                   <p class="mega-cta-label">Begin a conversation</p>
@@ -179,7 +171,7 @@
     <!-- ============== PAGE HERO ============== -->
     <section class="page-hero">
       <div class="page-hero-media">
-        <img src="images/hero-2.jpg" alt="Modern architectural facade" data-parallax="0.12">
+        <img src="images/hero-2.jpg" alt="" data-parallax="0.12" width="2000" height="1333" fetchpriority="high" decoding="async">
         <div class="page-hero-overlay"></div>
       </div>
       <div class="page-hero-content">
@@ -206,7 +198,7 @@
         <div class="story-grid">
           <div class="story-visual">
             <div class="story-image-wrap" data-reveal-image>
-              <img src="images/office-1.jpg" alt="JVK Technologies workspace" loading="lazy">
+              <img src="images/office-1.jpg" alt="Office desk with a computer monitor" loading="lazy" width="1999" height="857">
             </div>
             <div class="story-quote" data-reveal style="background: var(--surface-2);">
               <p style="color: var(--ink);">"We organize the preparation work behind important academic and technical
@@ -471,12 +463,12 @@
           <div class="footer-col">
             <h4>Services</h4>
             <ul>
-              <li><a href="index.html#services">Paper Publications</a></li>
-              <li><a href="index.html#services">Patent Publication</a></li>
-              <li><a href="index.html#services">Copyrights</a></li>
-              <li><a href="index.html#services">Thesis &amp; PhD</a></li>
-              <li><a href="index.html#services">Books &amp; E-Publishing</a></li>
-              <li><a href="index.html#services">Web &amp; Hosting</a></li>
+              <li><a href="index.html#paper-publications">Paper Publications</a></li>
+              <li><a href="index.html#patent-publication">Patent Publication</a></li>
+              <li><a href="index.html#copyrights">Copyrights</a></li>
+              <li><a href="index.html#thesis-phd">Thesis &amp; PhD</a></li>
+              <li><a href="index.html#books-e-publishing">Books &amp; E-Publishing</a></li>
+              <li><a href="index.html#web-hosting-internships">Web &amp; Hosting</a></li>
             </ul>
           </div>
           <div class="footer-col">

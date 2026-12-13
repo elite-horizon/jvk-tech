@@ -80,9 +80,6 @@
   background: rgba(15, 15, 15, 0.85);
   box-shadow: 0 1px 0 rgba(255,255,255,0.06);
 }
-[data-theme="dark"] .page-loader {
-  background: #0F0F0F;
-}
 [data-theme="dark"] .mobile-menu {
   background: #0F0F0F;
 }
@@ -889,6 +886,7 @@ input, textarea, select { font: inherit; color: inherit; }
   line-height: 1;
   opacity: 0.85;
 }
+.service-item { scroll-margin-top: 100px; }
 .service-content { max-width: 480px; }
 .service-title {
   font-family: var(--font-serif);
@@ -1639,11 +1637,11 @@ input, textarea, select { font: inherit; color: inherit; }
 }
 .contact-grid {
   display: grid;
-  grid-template-columns: 1.3fr 0.7fr;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
   gap: clamp(60px, 7vw, 100px);
   align-items: start;
 }
-.contact-copy { max-width: 620px; }
+.contact-copy { max-width: 620px; min-width: 0; }
 .contact-lead {
   margin-top: 36px;
   font-size: 17px;
@@ -1764,6 +1762,7 @@ input, textarea, select { font: inherit; color: inherit; }
 }
 .newsletter-form input {
   flex: 1;
+  min-width: 0;
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 0;

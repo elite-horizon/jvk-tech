@@ -18,12 +18,17 @@
   <meta property="og:description"
     content="Academic publication, patent, copyright, thesis, e-publishing, web hosting and technical training support from JVK Technologies.">
   <meta property="og:url" content="https://jvktech.com/">
-  <meta property="og:image" content="https://jvktech.com/images/library-1.jpg">
+  <meta property="og:image" content="https://jvktech.com/images/og/og-home.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="JVK Technologies — publication, patent and thesis support, Gudivada">
+  <meta property="og:locale" content="en_IN">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="JVK Technologies — Research, Publishing &amp; Patent Support">
   <meta name="twitter:description"
     content="Support for research publications, patents, copyrights, thesis documentation, e-publishing and technical services.">
-  <meta name="twitter:image" content="https://jvktech.com/images/library-1.jpg">
+  <meta name="twitter:image" content="https://jvktech.com/images/og/og-home.jpg">
+  <meta name="twitter:image:alt" content="JVK Technologies — publication, patent and thesis support, Gudivada">
   <link rel="icon" href="assets/jvk-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +37,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <script>!function () { var t = localStorage.getItem('jvk-theme') || 'system'; var e = t === 'system' ? (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light') : t; document.documentElement.setAttribute('data-theme', e) }()</script>
+  <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.jvkMainReady)document.documentElement.classList.remove('js')},3000);try{var t=localStorage.getItem('jvk-theme')||'system';var e=t==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t;document.documentElement.setAttribute('data-theme',e)}catch(x){}</script>
   <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -65,20 +70,50 @@
         }
       }
     </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What should I send first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A short note with your service requirement, subject area, deadline and any draft or supporting files you already have."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you handle confidential material?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Research drafts, invention notes, academic files and client details are treated as private working material."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you help if my work is still early?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Early-stage support can include topic direction, document structure, planning, checklists and next-step guidance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do we decide the scope?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We review your requirement, current material, timeline and expected output before suggesting the next practical step."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 
 <body>
 
-  <!-- ============== PAGE LOADER ============== -->
-  <div class="page-loader" id="pageLoader" aria-hidden="true">
-    <div class="loader-inner">
-      <div class="loader-mark">
-        <span class="loader-line"></span>
-        <span class="loader-line"></span>
-      </div>
-      <p class="loader-text">JVK Technologies</p>
-    </div>
-  </div>
 
 
 
@@ -106,33 +141,33 @@
               <div class="mega-inner">
                 <div class="mega-col">
                   <p class="mega-label">Academic</p>
-                  <a href="index.html#services" class="mega-item">
+                  <a href="index.html#paper-publications" class="mega-item">
                     <span class="mega-num">01</span>
                     <span class="mega-name">Paper Publications</span>
                   </a>
-                  <a href="index.html#services" class="mega-item">
-                    <span class="mega-num">02</span>
+                  <a href="index.html#thesis-phd" class="mega-item">
+                    <span class="mega-num">04</span>
                     <span class="mega-name">Thesis &amp; PhD</span>
                   </a>
-                  <a href="index.html#services" class="mega-item">
-                    <span class="mega-num">03</span>
+                  <a href="index.html#books-e-publishing" class="mega-item">
+                    <span class="mega-num">05</span>
                     <span class="mega-name">Books &amp; E-Publishing</span>
                   </a>
                 </div>
                 <div class="mega-col">
                   <p class="mega-label">Intellectual Property</p>
-                  <a href="index.html#services" class="mega-item">
-                    <span class="mega-num">04</span>
+                  <a href="index.html#patent-publication" class="mega-item">
+                    <span class="mega-num">02</span>
                     <span class="mega-name">Patent Publication</span>
                   </a>
-                  <a href="index.html#services" class="mega-item">
-                    <span class="mega-num">05</span>
+                  <a href="index.html#copyrights" class="mega-item">
+                    <span class="mega-num">03</span>
                     <span class="mega-name">Copyrights</span>
                   </a>
                 </div>
                 <div class="mega-col">
                   <p class="mega-label">Technology</p>
-                  <a href="index.html#services" class="mega-item">
+                  <a href="index.html#web-hosting-internships" class="mega-item">
                     <span class="mega-num">06</span>
                     <span class="mega-name">Web, Hosting &amp; Internships</span>
                   </a>
@@ -221,7 +256,7 @@
     <!-- ============== HERO ============== -->
     <section class="hero" id="hero">
       <div class="hero-media">
-        <img src="images/library-1.jpg" alt="Elegant library interior" class="hero-image" data-parallax="0.15">
+        <img src="images/library-1.jpg" alt="" class="hero-image" data-parallax="0.15" width="1400" height="1867" fetchpriority="high" decoding="async">
         <div class="hero-overlay"></div>
       </div>
       <div class="hero-grain" aria-hidden="true"></div>
@@ -232,13 +267,14 @@
           Est. Gudivada, India — MSME Registered
         </p>
         <h1 class="hero-title">
-          <span class="title-line" data-reveal-line="0">The art of</span>
-          <span class="title-line title-serif" data-reveal-line="1">scholarly</span>
-          <span class="title-line" data-reveal-line="2">precision.</span>
+          <span class="title-line" data-reveal-line="0">Publication,</span>
+          <span class="title-line title-serif" data-reveal-line="1">patent &amp; thesis</span>
+          <span class="title-line" data-reveal-line="2">support.</span>
         </h1>
         <p class="hero-copy" data-reveal>
-          Professional support for research publications, patents, copyrights, thesis documentation, e-publishing, web
-          hosting and practical technical learning — crafted with the patience of an atelier.
+          The art of scholarly precision — professional help with research paper publication, patent filing,
+          copyright registration, thesis &amp; PhD work, book publishing, web hosting and technical training, from
+          Gudivada, Andhra Pradesh.
         </p>
         <div class="hero-actions" data-reveal>
           <a href="contact.html" class="btn btn-dark btn-magnetic" data-magnetic>
@@ -292,7 +328,7 @@
 
         <div class="services-list">
 
-          <article class="service-item" data-reveal>
+          <article class="service-item" id="paper-publications" data-reveal>
             <div class="service-index"><span>01</span></div>
             <div class="service-content">
               <h3 class="service-title">Paper Publications</h3>
@@ -305,15 +341,15 @@
               </ul>
             </div>
             <div class="service-plate">
-              <img src="images/service-1.png" alt="Library" loading="lazy">
+              <img src="images/service-1.png" alt="Stack of printed research journals on a desk" loading="lazy" width="1024" height="1024">
               <span class="plate-tag">Indexed</span>
             </div>
           </article>
 
-          <article class="service-item service-reverse" data-reveal>
+          <article class="service-item service-reverse" id="patent-publication" data-reveal>
             <div class="service-index"><span>02</span></div>
             <div class="service-content">
-              <h3 class="service-title" style="white-space: nowrap;">Patent Publication and Grant</h3>
+              <h3 class="service-title service-title-nowrap">Patent Publication and Grant</h3>
               <p class="service-desc">Documentation guidance and filing coordination for patent publication, design
                 patent needs and selected grant processes.</p>
               <ul class="service-meta">
@@ -323,12 +359,12 @@
               </ul>
             </div>
             <div class="service-plate">
-              <img src="images/service-2.png" alt="Marble" loading="lazy">
+              <img src="images/service-2.png" alt="Technical patent drawing on a desk" loading="lazy" width="1024" height="1024">
               <span class="plate-tag">Filed</span>
             </div>
           </article>
 
-          <article class="service-item" data-reveal>
+          <article class="service-item" id="copyrights" data-reveal>
             <div class="service-index"><span>03</span></div>
             <div class="service-content">
               <h3 class="service-title">Copyrights</h3>
@@ -341,12 +377,12 @@
               </ul>
             </div>
             <div class="service-plate">
-              <img src="images/service-3.png" alt="Marble interior" loading="lazy">
+              <img src="images/service-3.png" alt="Copyright registration certificate on a desk" loading="lazy" width="1024" height="1024">
               <span class="plate-tag">Registered</span>
             </div>
           </article>
 
-          <article class="service-item service-reverse" data-reveal>
+          <article class="service-item service-reverse" id="thesis-phd" data-reveal>
             <div class="service-index"><span>04</span></div>
             <div class="service-content">
               <h3 class="service-title">Thesis and PhD Assistance</h3>
@@ -359,12 +395,12 @@
               </ul>
             </div>
             <div class="service-plate">
-              <img src="images/service-4.png" alt="Studio workspace" loading="lazy">
+              <img src="images/service-4.png" alt="Laptop with a thesis draft beside a bound dissertation" loading="lazy" width="1024" height="1024">
               <span class="plate-tag">Drafted</span>
             </div>
           </article>
 
-          <article class="service-item" data-reveal>
+          <article class="service-item" id="books-e-publishing" data-reveal>
             <div class="service-index"><span>05</span></div>
             <div class="service-content">
               <h3 class="service-title">Books and E-Publishing</h3>
@@ -377,15 +413,15 @@
               </ul>
             </div>
             <div class="service-plate">
-              <img src="images/service-5.png" alt="Library" loading="lazy">
+              <img src="images/service-5.png" alt="Printed academic books next to an e-reader" loading="lazy" width="1024" height="1024">
               <span class="plate-tag">Published</span>
             </div>
           </article>
 
-          <article class="service-item service-reverse" data-reveal>
+          <article class="service-item service-reverse" id="web-hosting-internships" data-reveal>
             <div class="service-index"><span>06</span></div>
             <div class="service-content">
-              <h3 class="service-title" style="white-space: nowrap;">Web, Hosting and Internships</h3>
+              <h3 class="service-title service-title-nowrap">Web, Hosting and Internships</h3>
               <p class="service-desc">Portfolio websites, hosting setup, technical internships and applied training for
                 students and early professionals.</p>
               <ul class="service-meta">
@@ -395,7 +431,7 @@
               </ul>
             </div>
             <div class="service-plate">
-              <img src="images/service-6.png" alt="Office workspace" loading="lazy">
+              <img src="images/service-6.png" alt="Desk with a website design on a monitor" loading="lazy" width="1024" height="1024">
               <span class="plate-tag">Deployed</span>
             </div>
           </article>
@@ -479,7 +515,7 @@
         <div class="work-grid">
           <article class="work-card" data-reveal>
             <div class="work-image">
-              <img src="images/work-1.png" alt="Research roadmap" loading="lazy">
+              <img src="images/work-1.png" alt="Research roadmap and academic plan documents" loading="lazy" width="1024" height="1024">
               <span class="work-tag">Planning</span>
             </div>
             <div class="work-body">
@@ -492,7 +528,7 @@
 
           <article class="work-card" data-reveal>
             <div class="work-image">
-              <img src="images/work-2.png" alt="Document readiness" loading="lazy">
+              <img src="images/work-2.png" alt="Organised folders of research documents" loading="lazy" width="1024" height="1024">
               <span class="work-tag">Preparation</span>
             </div>
             <div class="work-body">
@@ -505,7 +541,7 @@
 
           <article class="work-card" data-reveal>
             <div class="work-image">
-              <img src="images/work-3.png" alt="Submission support" loading="lazy">
+              <img src="images/work-3.png" alt="Dissertation submission checklist beside a laptop" loading="lazy" width="1024" height="1024">
               <span class="work-tag">Filing</span>
             </div>
             <div class="work-body">
@@ -518,7 +554,7 @@
 
           <article class="work-card" data-reveal>
             <div class="work-image">
-              <img src="images/work-4.png" alt="Technical launch" loading="lazy">
+              <img src="images/work-4.png" alt="Laptop showing a newly launched website" loading="lazy" width="1024" height="1024">
               <span class="work-tag">Launch</span>
             </div>
             <div class="work-body">
@@ -724,12 +760,12 @@
           <div class="footer-col">
             <h4>Services</h4>
             <ul>
-              <li><a href="index.html#services">Paper Publications</a></li>
-              <li><a href="index.html#services">Patent Publication</a></li>
-              <li><a href="index.html#services">Copyrights</a></li>
-              <li><a href="index.html#services">Thesis &amp; PhD</a></li>
-              <li><a href="index.html#services">Books &amp; E-Publishing</a></li>
-              <li><a href="index.html#services">Web &amp; Hosting</a></li>
+              <li><a href="index.html#paper-publications">Paper Publications</a></li>
+              <li><a href="index.html#patent-publication">Patent Publication</a></li>
+              <li><a href="index.html#copyrights">Copyrights</a></li>
+              <li><a href="index.html#thesis-phd">Thesis &amp; PhD</a></li>
+              <li><a href="index.html#books-e-publishing">Books &amp; E-Publishing</a></li>
+              <li><a href="index.html#web-hosting-internships">Web &amp; Hosting</a></li>
             </ul>
           </div>
           <div class="footer-col">
