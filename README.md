@@ -7,7 +7,7 @@ Static redesign of `jvktech.com`.
 - `index.html` - redesigned home page
 - `about.html` - company overview
 - `privacy-policy.html` - terms and privacy content
-- `contact.html` - static contact page using `mailto:admin@jvktech.com`
+- `contact.html` - static contact page using `mailto:jvktechno@gmail.com`
 
 ## AWS Hosting
 
