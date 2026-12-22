@@ -270,22 +270,29 @@
    GOOGLE REVIEWS — responsive rules
    ========================================================= */
 @media (max-width: 1024px) {
-  .g-reviews-grid { grid-template-columns: repeat(2, 1fr); }
+  .g-track > .g-review { flex-basis: calc((100% - 24px) / 2); }
+  /* let the row run to the screen edge so the next card peeks in */
+  .g-track { margin-right: calc(-1 * var(--gutter)); padding-right: var(--gutter); }
 }
 
 @media (max-width: 860px) {
   .g-reviews-head { grid-template-columns: 1fr; gap: 32px; align-items: start; }
   .g-rating { justify-self: start; }
+  .g-ask { flex-direction: column; align-items: flex-start; }
 }
 
 @media (max-width: 640px) {
-  .g-reviews-grid { grid-template-columns: 1fr; gap: 16px; }
+  .g-track { gap: 14px; }
+  .g-track > .g-review { flex-basis: 86%; }   /* next card peeks in: swipe hint */
   .g-review { padding: 26px 22px 22px; }
-  .g-review-text p { -webkit-line-clamp: 5; }
+  .g-review-text p { -webkit-line-clamp: 7; }
   .g-rating { width: 100%; gap: 18px; padding: 20px 22px; }
+  .g-controls { margin-top: 22px; gap: 12px; }
+  .g-buttons { gap: 8px; }
+  .g-buttons .quote-arrow { width: 40px; height: 40px; }
 }
 
 @media (hover: none), (pointer: coarse) {
-  .g-review:not(.g-review-ask):hover,
+  .g-review:hover,
   .g-rating:hover { translate: none; }
 }
