@@ -265,3 +265,27 @@
 
   .cta-band-title { font-size: clamp(28px, 8vw, 40px); }
 }
+
+/* =========================================================
+   GOOGLE REVIEWS — responsive rules
+   ========================================================= */
+@media (max-width: 1024px) {
+  .g-reviews-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 860px) {
+  .g-reviews-head { grid-template-columns: 1fr; gap: 32px; align-items: start; }
+  .g-rating { justify-self: start; }
+}
+
+@media (max-width: 640px) {
+  .g-reviews-grid { grid-template-columns: 1fr; gap: 16px; }
+  .g-review { padding: 26px 22px 22px; }
+  .g-review-text p { -webkit-line-clamp: 5; }
+  .g-rating { width: 100%; gap: 18px; padding: 20px 22px; }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .g-review:not(.g-review-ask):hover,
+  .g-rating:hover { translate: none; }
+}
