@@ -1353,6 +1353,223 @@ input, textarea, select { font: inherit; color: inherit; }
   border-radius: 999px;
 }
 
+/* ---------- 18b. GOOGLE REVIEWS ---------- */
+.g-reviews {
+  --star-on: var(--gold);
+  --star-off: #DCD5C7;
+  padding: clamp(60px, 8vw, 120px) 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+[data-theme="dark"] .g-reviews {
+  --star-off: #3D3830;
+}
+.g-reviews-head {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 60px;
+  align-items: end;
+  margin-bottom: clamp(48px, 6vw, 80px);
+}
+
+/* Star row — the gold fill follows --rating (0 to 5) */
+.g-stars {
+  --rating: 5;
+  display: inline-block;
+  font-family: Arial, "Segoe UI Symbol", sans-serif;
+  font-size: 15px;
+  line-height: 1;
+  letter-spacing: 3px;
+  white-space: nowrap;
+}
+.g-stars::before {
+  content: "\2605\2605\2605\2605\2605";
+  background: linear-gradient(90deg,
+    var(--star-on) calc(var(--rating) / 5 * 100%),
+    var(--star-off) calc(var(--rating) / 5 * 100%));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Overall rating badge */
+.g-rating {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 30px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  transition: translate var(--t) var(--ease), box-shadow var(--t), border-color var(--t);
+}
+.js .g-rating[data-reveal] {
+  transition: opacity 1s var(--ease-out), transform 1s var(--ease-out),
+              translate var(--t) var(--ease), box-shadow var(--t), border-color var(--t);
+}
+.g-rating:hover {
+  translate: 0 -3px;
+  border-color: var(--gold);
+  box-shadow: var(--sh-md);
+}
+.g-rating-score {
+  font-family: var(--font-serif);
+  font-size: clamp(52px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.g-rating-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+/* No letter-spacing here, so a part-star (e.g. 4.7) fills accurately */
+.g-rating .g-stars { font-size: 20px; letter-spacing: 0; }
+.g-rating-count {
+  font-size: 14px;
+  color: var(--muted);
+}
+.g-rating-link,
+.g-review-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+}
+.g-rating-link svg,
+.g-review-link svg { transition: transform var(--t) var(--ease); }
+.g-rating:hover .g-rating-link svg,
+.g-review:hover .g-review-link svg { transform: translate(3px, -3px); }
+
+/* Review cards — the whole card opens the Google reviews page */
+.g-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.g-review {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 30px 28px 26px;
+  background: var(--bg);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--r-lg);
+  transition: translate var(--t) var(--ease), box-shadow var(--t), border-color var(--t);
+}
+.js .g-review[data-reveal] {
+  transition: opacity 1s var(--ease-out), transform 1s var(--ease-out),
+              translate var(--t) var(--ease), box-shadow var(--t), border-color var(--t);
+}
+.g-review:not(.g-review-ask):hover {
+  translate: 0 -6px;
+  border-color: var(--border);
+  box-shadow: var(--sh-lg);
+}
+.g-review:not(.g-review-ask):focus-within {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+.g-review-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.g-avatar {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gold-soft);
+  color: var(--gold-ink);
+  font-family: var(--font-serif);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.g-review-who {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+.g-review-name {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.g-review-text {
+  flex: 1;
+  margin: 0;
+}
+.g-review-text p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink-2);
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.g-review-link { margin-top: auto; }
+.g-review-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-lg);
+}
+.g-review-link:focus-visible { outline: none; }
+
+/* "Write a review" tile */
+.g-review-ask {
+  justify-content: center;
+  gap: 14px;
+  background: var(--gold-soft);
+  border-color: transparent;
+}
+.g-ask-kicker {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+}
+.g-ask-title {
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 2.4vw, 30px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+.g-ask-title em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold-ink);
+}
+.g-ask-text {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.g-review-ask .btn {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
 /* ---------- 19. ENGAGEMENTS (pricing) ---------- */
 .engagements {
   padding: clamp(60px, 8vw, 120px) 0;
